@@ -1,2 +1,2 @@
-# Numpy-Tutorial
-A collection of NumPy practice programs covering array creation, indexing, broadcasting and mathematical operations.
+# NumPy-Tutorial
+A collection of NumPy practice notebooks covering array creation, indexing, broadcasting and mathematical operations.
